@@ -13,15 +13,14 @@ export default function PrivacyPage() {
         <h2>Information We Collect</h2>
         <p>
           Grubel Property Services may collect contact details, quote numbers,
-          property details, service preferences, access notes, application
-          details, uploaded documents, and message content submitted through
-          website forms.
+          property details, turnover dates and guest timing, service preferences,
+          access notes, and messages submitted through website forms. Historical
+          service and application records may also be retained.
         </p>
         <h2>How Information Is Used</h2>
         <p>
-          Information is used to review requests, prepare quotes, coordinate
-          scheduling, process service payments, evaluate subcontractor
-          applications, communicate next steps, and maintain basic business
+          Information is used to review requests, prepare quotes, coordinate cleaning and scheduling, process service payments where applicable,
+          communicate next steps, and maintain basic business
           records.
         </p>
         <h2>Subcontractor Information</h2>
@@ -33,8 +32,8 @@ export default function PrivacyPage() {
         <h2>Property and Access Information</h2>
         <p>
           Customers should only submit property access information they are
-          authorized to share. Access details may be used to coordinate approved
-          walkthroughs, maintenance, repairs, turnover prep, and vendor visits.
+          authorized to share. Access details may be used to coordinate approved cleaning visits. Please arrange access securely after the cleaning
+          is confirmed rather than providing codes or passwords in the request form.
         </p>
         <h2>Payment Information</h2>
         <p>
@@ -44,8 +43,7 @@ export default function PrivacyPage() {
         </p>
         <h2>Contact</h2>
         <p>
-          Questions about privacy can be sent through the request form on the
-          Contact page.
+          Questions about privacy can be sent to info@grubelps.com.
         </p>
       </LegalContent>
     </>
@@ -63,3 +61,4 @@ function LegalContent({ children }: { children: ReactNode }) {
     </section>
   );
 }
+

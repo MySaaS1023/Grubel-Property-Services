@@ -4,11 +4,11 @@ import { SiteChrome } from "@/components/SiteChrome";
 
 export const metadata: Metadata = {
   title: {
-    default: "Grubel Property Services",
+    default: "Vacation Rental Cleaning | Grubel Property Services",
     template: "%s | Grubel Property Services",
   },
   description:
-    "Preventative property checks, minor repair support, and turnover prep for homeowners, landlords, and property managers in Arizona.",
+    "Vacation rental turnover cleaning for Airbnb and Vrbo hosts, short-term rental owners, and property managers in Arizona.",
   metadataBase: new URL("https://grubelps.com"),
   icons: {
     icon: "/favicon.ico",
@@ -28,3 +28,4 @@ export default function RootLayout({
     </html>
   );
 }
+

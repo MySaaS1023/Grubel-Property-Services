@@ -16,14 +16,15 @@ export default async function AdminRequestsPage() {
   const { serviceRequests, uploads } = await getAdminData();
   const appointments = await getScheduledConsultations();
   const activeRequests = serviceRequests.filter((request) =>
+    readText(request, "service_type") !== "Vacation Rental Turnover" &&
     requestStatuses.includes(readText(request, "status", "New Request") as never),
   );
 
   return (
     <AdminGuard>
       <AdminShell
-        description="Review service request submissions from the request service intake form."
-        title="Requests"
+        description="Historical property-service requests. New vacation rental turnover requests appear under Cleaning Requests."
+        title="Previous Requests"
       >
         <div className="grid gap-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
@@ -196,3 +197,4 @@ function RequestActionButton({
     </form>
   );
 }
+

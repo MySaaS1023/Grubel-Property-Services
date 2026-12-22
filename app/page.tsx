@@ -1,61 +1,21 @@
-import { Button } from "@/components/Button";
-import { CTASection } from "@/components/CTASection";
-import { HomeCoreServices } from "@/components/HomeCoreServices";
+import { CleaningButton, CleaningCallout, CleaningChecklist } from "@/components/CleaningContent";
 
 export default function Home() {
-  return (
-    <>
-      <section className="relative overflow-hidden bg-navy">
-        <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(197,138,75,0.18),transparent_38%),linear-gradient(90deg,rgba(255,255,255,0.045)_1px,transparent_1px),linear-gradient(0deg,rgba(255,255,255,0.045)_1px,transparent_1px)] bg-[size:auto,64px_64px,64px_64px]" />
-        <div className="site-container relative grid items-center gap-12 py-16 lg:grid-cols-[0.95fr_1.05fr] lg:py-20">
-          <div className="max-w-2xl">
-            <p className="text-sm font-black uppercase tracking-[0.22em] text-accent">
-              Grubel Property Services
-            </p>
-            <h1 className="mt-5 text-4xl font-black leading-[1.08] text-white sm:text-6xl sm:leading-[1.06]">
-              Reliable Cleaning & Property Care You Can Count On
-            </h1>
-            <p className="mt-4 text-lg leading-8 text-white/90">
-              Grubel Property Services provides dependable cleaning and routine
-              property care for homeowners, rentals, and properties that need
-              reliable attention.
-            </p>
-            <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-              <Button href="/request-service">Request Cleaning</Button>
-              <Button
-                className="border-white/25 bg-white text-navy hover:border-white hover:text-accentDark"
-                href="/services"
-                variant="outline"
-              >
-                View Services
-              </Button>
-            </div>
-          </div>
-          <div className="overflow-hidden rounded-lg border border-white/15 shadow-2xl shadow-black/35">
-            <img
-              alt="Grubel Property Services team performing property service work"
-              className="h-full w-full object-cover"
-              src="/hero/hero-services.png"
-            />
-          </div>
+  return <>
+    <section className="gps-hero">
+      <div className="site-container gps-hero-grid">
+        <div className="gps-hero-copy">
+          <p className="gps-eyebrow">VACATION RENTAL CLEANING</p>
+          <h1>Fresh stays.<br />Happy arrivals.</h1>
+          <p className="gps-lead">Vacation rental turnover cleaning for Airbnb and Vrbo hosts, short-term rental owners, and property managers.</p>
+          <div className="gps-actions"><CleaningButton /><CleaningButton href="/services" secondary>Explore services</CleaningButton></div>
         </div>
-      </section>
-
-      <section className="bg-white py-16">
-        <div className="site-container">
-          <div className="max-w-2xl">
-            <h2 className="text-3xl font-black text-navy">Our Core Services</h2>
-          </div>
-          <HomeCoreServices />
-        </div>
-      </section>
-
-      <CTASection
-        buttonHref="/request-service"
-        buttonLabel="Request Cleaning"
-        description="Tell us what you need and let Grubel Property Services take it from there."
-        title="Ready for a cleaner, better-cared-for property?"
-      />
-    </>
-  );
+        <div className="gps-hero-image"><img src="/hero/vacation-rental.webp" alt="A guest-ready vacation rental bedroom with crisp linens and folded towels" /><div className="gps-photo-note"><span aria-hidden="true">✓</span><div><strong>Guest-ready, every turnover.</strong><small>Cleaning, linens & finishing touches</small></div></div></div>
+      </div>
+    </section>
+    <section className="gps-proof"><div className="site-container gps-proof-grid"><div><strong>Turnover cleaning</strong><span>Between guest stays</span></div><div><strong>Host-focused service</strong><span>Built for short-term rentals</span></div><div><strong>Completion updates</strong><span>Photos and visible issue reporting</span></div></div></section>
+    <section className="gps-section"><div className="site-container"><div className="gps-section-intro"><p className="gps-eyebrow">WHAT WE DO</p><h2>All the little things that make a great stay.</h2><p>From fresh sheets to spotless bathrooms, we help prepare your rental for the next arrival.</p></div><CleaningChecklist /></div></section>
+    <section className="gps-section gps-section-tint"><div className="site-container"><div className="gps-section-intro"><p className="gps-eyebrow">HOW IT WORKS</p><h2>One less thing on your hosting list.</h2></div><div className="gps-steps"><article><span>01</span><h3>Request your turnover</h3><p>Share property details, the cleaning date and your guest arrival window.</p></article><article><span>02</span><h3>Confirm the cleaning</h3><p>We'll check availability, send a quote and confirm the scope with you.</p></article><article><span>03</span><h3>Welcome the next guest</h3><p>Receive a completion update and photos once the property has been prepared.</p></article></div></div></section>
+    <CleaningCallout />
+  </>;
 }
