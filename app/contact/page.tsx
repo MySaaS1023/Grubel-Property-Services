@@ -1,46 +1,6 @@
-import { ContactForm } from "@/components/ContactForm";
-
+import type { Metadata } from "next";
+import { CleaningButton } from "@/components/CleaningContent";
+export const metadata: Metadata = { title: "Contact" };
 export default function ContactPage() {
-  return (
-    <>
-      <section className="bg-stonewash">
-        <div className="site-container py-16 lg:py-20">
-          <div className="mx-auto max-w-4xl">
-            <p className="mb-4 text-sm font-black uppercase tracking-[0.2em] text-accentDark">
-              Contact
-            </p>
-            <h1 className="text-4xl font-black leading-tight text-navy sm:text-5xl">
-              Contact Grubel Property Services
-            </h1>
-            <p className="mt-5 text-lg leading-8 text-charcoal/75">
-              Questions, project inquiries, customer support, feedback, or
-              property concerns? Contact our team below.
-            </p>
-            <div className="mt-6 grid gap-2 text-sm font-bold text-charcoal sm:grid-cols-2">
-              <p>
-                Phone:{" "}
-                <a className="text-accentDark hover:text-navy" href="tel:4804207398">
-                  (480) 420-7398
-                </a>
-              </p>
-              <p>
-                Email:{" "}
-                <a className="text-accentDark hover:text-navy" href="mailto:info@grubelps.com">
-                  info@grubelps.com
-                </a>
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-white py-16">
-        <div className="site-container">
-          <div className="mx-auto max-w-4xl">
-            <ContactForm />
-          </div>
-        </div>
-      </section>
-    </>
-  );
+  return <><section className="gps-page-hero"><div className="site-container"><p className="gps-eyebrow">CONTACT</p><h1>Let's talk about your rental.</h1><p>Questions about recurring turnovers, property requirements or a specific cleaning date? Get in touch.</p></div></section><section className="gps-section"><div className="site-container gps-contact-grid"><article><h2>Call us</h2><a href="tel:4804207398">(480) 420-7398</a></article><article><h2>Email us</h2><a href="mailto:info@grubelps.com">info@grubelps.com</a></article><article><h2>Ready to schedule?</h2><p>Send us your property and turnover details.</p><CleaningButton /></article></div></section></>;
 }

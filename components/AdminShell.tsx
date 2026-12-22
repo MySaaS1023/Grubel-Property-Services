@@ -3,10 +3,9 @@ import type { ReactNode } from "react";
 import { LogoutButton } from "@/components/LogoutButton";
 
 const adminTabs = [
-  { href: "/admin/requests", label: "Requests" },
-  { href: "/admin/projects", label: "Projects" },
-  { href: "/admin/subcontractors", label: "Vendors" },
+  { href: "/admin/cleaning", label: "Cleaning Requests" },
   { href: "/admin/finance", label: "Finance" },
+  { href: "/admin/requests", label: "Previous Requests" },
 ];
 
 export function AdminShell({
@@ -78,3 +77,4 @@ export function AdminNotice() {
     </p>
   );
 }
+

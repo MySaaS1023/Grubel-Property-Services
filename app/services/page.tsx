@@ -1,46 +1,9 @@
-import { CTASection } from "@/components/CTASection";
-import { HomeCoreServices } from "@/components/HomeCoreServices";
-
+import type { Metadata } from "next";
+import { addOns, CleaningCallout, CleaningChecklist } from "@/components/CleaningContent";
+export const metadata: Metadata = { title: "Vacation Rental Cleaning Services" };
 export default function ServicesPage() {
-  return (
-    <>
-      <section className="bg-stonewash">
-        <div className="site-container pb-10 pt-16 lg:pb-12 lg:pt-20">
-          <div className="mx-auto max-w-4xl">
-            <p className="mb-4 text-sm font-black uppercase tracking-[0.2em] text-accentDark">
-              SERVICES
-            </p>
-            <h1 className="text-4xl font-black leading-tight text-navy sm:text-5xl">
-              Simple services. Dependable property care.
-            </h1>
-            <p className="mt-5 text-lg leading-8 text-charcoal/75">
-              Start with the service your property needs today. Grubel currently
-              provides professional cleaning and routine property care, with
-              additional property maintenance services planned for the future.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="bg-white pb-16 pt-8">
-        <div className="site-container">
-          <div className="mx-auto max-w-4xl">
-            <HomeCoreServices
-              ctaLabels={{
-                "Cleaning Services": "View Cleaning Services",
-                "Property Management": "View Property Care",
-              }}
-            />
-          </div>
-        </div>
-      </section>
-
-      <CTASection
-        buttonHref="/request-service"
-        buttonLabel="Request Service"
-        description="Tell us about your property and we’ll help with the next step."
-        title="Not sure which service you need?"
-      />
-    </>
-  );
+  return <><section className="gps-page-hero"><div className="site-container"><p className="gps-eyebrow">CLEANING SERVICES</p><h1>Prepared for the next guest.</h1><p>We specialize in short-term rental turnovers. Every request is quoted based on property size, condition, timing and the services needed.</p></div></section>
+  <section className="gps-section"><div className="site-container"><div className="gps-section-intro"><h2>Standard turnover cleaning</h2><p>The essentials that make a property feel refreshed between stays.</p></div><CleaningChecklist /></div></section>
+  <section className="gps-section gps-section-tint"><div className="site-container"><div className="gps-section-intro"><h2>Additional services</h2><p>Request these add-ons when you book. We'll confirm availability and any additional cost.</p></div><div className="gps-steps">{addOns.map(([name, detail]) => <article key={name}><h3>{name}</h3><p>{detail}</p></article>)}</div></div></section>
+  <CleaningCallout /></>;
 }

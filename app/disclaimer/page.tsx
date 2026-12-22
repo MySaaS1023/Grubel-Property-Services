@@ -20,7 +20,7 @@ export default function DisclaimerPage() {
                 Information on this website is provided for general business and
                 service information only. It does not create a guarantee,
                 warranty, or binding scope of work until Grubel Property
-                Services reviews the project details and confirms the requested
+                Services reviews the cleaning details and confirms the requested
                 service.
               </p>
             </div>
@@ -30,8 +30,8 @@ export default function DisclaimerPage() {
                 Service Limitations
               </h2>
               <p className="mt-3 leading-7">
-                Virtual reviews and property checks are visible condition
-                walkthroughs intended for maintenance and operational support.
+                Completion photos and reports of visible issues document the
+                cleaning visit and do not constitute a property inspection.
                 Grubel Property Services does not provide licensed home
                 inspection services, engineering reports, structural
                 evaluations, or specialty trade certifications.
@@ -39,13 +39,10 @@ export default function DisclaimerPage() {
             </div>
 
             <div>
-              <h2 className="text-2xl font-black text-navy">Project Scope</h2>
+              <h2 className="text-2xl font-black text-navy">Cleaning Scope</h2>
               <p className="mt-3 leading-7">
-                Some repair, construction, electrical, plumbing, structural, or
-                specialty work may require licensed contractors or third-party
-                vendors depending on project scope and local requirements.
-                Pricing, scheduling, access requirements, and service
-                availability are confirmed after review.
+                Pricing, scheduling, access requirements, add-ons, and service
+                availability are confirmed after reviewing the cleaning request.
               </p>
             </div>
           </div>
@@ -54,3 +51,4 @@ export default function DisclaimerPage() {
     </>
   );
 }
+
