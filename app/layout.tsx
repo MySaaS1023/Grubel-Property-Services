@@ -4,11 +4,11 @@ import { SiteChrome } from "@/components/SiteChrome";
 
 export const metadata: Metadata = {
   title: {
-    default: "Vacation Rental Cleaning | Grubel Property Services",
+    default: "Prescott Vacation Rental Cleaning | Grubel Property Services",
     template: "%s | Grubel Property Services",
   },
   description:
-    "Vacation rental turnover cleaning for Airbnb and Vrbo hosts, short-term rental owners, and property managers in Arizona.",
+    "Vacation rental turnover cleaning for Airbnb and Vrbo hosts and property managers in Prescott, Prescott Valley, Chino Valley and Dewey-Humboldt, Arizona.",
   metadataBase: new URL("https://grubelps.com"),
   icons: {
     icon: "/favicon.ico?v=2",
